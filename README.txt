@@ -1,19 +1,10 @@
-# Nithyashree's Portfolio
+NITHYASHREE K — PORTFOLIO
 
-Open `index.html` in a browser to view the portfolio. Keep `profile.jpeg` in the same folder; it is the circular profile photo used on the page.
+Run: unzip, then double-click index.html.
+Publish: open https://github.com/nithyakrishnamurthy/nithyashree-portfolio, choose Add file > Upload files,
+upload ALL files from this folder to the repository root, and commit to main.
+Site: https://nithyakrishnamurthy.github.io/nithyashree-portfolio/
 
-## Add a project
-
-Open `index.html` in a text editor and find `const projects = [`. Add another entry inside the square brackets, following this format:
-
-```js
-{ title: 'Project name', type: 'Website or app', description: 'What it does and what you contributed.', tools: 'Tools and technologies used', url: 'https://your-project-link' }
-```
-
-Separate project entries with commas. Save the file and refresh the page. The project cards include a short summary and a tools and technologies line. The live project pages did not show their technology stacks, so those fields are left for you to fill with the exact tools you used rather than guessing.
-
-## Update profile links
-
-The GitHub and LinkedIn links are near the bottom of `index.html`. Replace them if your profile links change.
-
-
+Files: index.html, style.css, script.js, gsap.min.js, ScrollTrigger.min.js (GSAP 3.12.5),
+profile-cutout.webp and profile-rim.webp (hero cutout and edge light), profile.webp (your original).
+Edit text and project links directly in index.html. Fonts are included (.woff2).
